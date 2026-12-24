@@ -1,0 +1,4 @@
+# [default] pulls in yt-dlp-ejs, which yt-dlp needs to solve YouTube's JS challenges.
+# Left unpinned on purpose: YouTube changes often, so you want the newest yt-dlp.
+yt-dlp[default]
+mutagen
